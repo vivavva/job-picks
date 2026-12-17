@@ -166,14 +166,14 @@ footer{border-top:1px solid var(--line);padding-top:12px;padding-bottom:40px;col
     <p><b>Status</b> moves through To apply → Applied → Interview → Offer, or Rejected / Not interested. The funnel at the top counts every job across all days.</p>
     <p><b>Not interested</b>: pick a reason in one click. Claude uses these reasons and the "To apply" marks to tune the Appeal score and future searches.</p>
     <p><b>Reminders</b> at the top flag high-priority jobs that close within 5 days and jobs marked "To apply" for more than 3 days without applying.</p>
-    <p><b>Tailor my CV</b>: Claude audits his latest CV against the posting, adapts it and writes a short cover letter, without adding anything untrue. Tapping it opens a pre-filled email — just press send. The tailored files come back by email.</p>
+    <p><b>Tailor my CV</b>: Claude audits his latest CV against the posting, adapts it and writes a short cover letter, without adding anything untrue. Tapping it sends the request to Claude automatically; the tailored files come back within a few hours.</p>
     <p><b>Salary</b>: from the posting when stated, otherwise an estimate with its source and confidence. <b>Fit</b>: how well his experience covers the requirements. <b>Appeal</b>: how much he is likely to enjoy it.</p>
     <p id="prefs"></p>
   </details>
 </main>
-<footer id="foot">Your marks and notes are saved on this device only. "Tailor CV + cover letter" opens an email request; the tailored CV comes back by email, usually within a few hours.</footer>
+<footer id="foot">Your marks and notes are saved on this device only. Marks and "Tailor CV" requests are also sent to Claude, who picks them up within about an hour (8:00–22:00 Berlin).</footer>
 <script>
-(()=>{const TO='';const LS='jobpicks-local-v1';
+(()=>{const TOPIC='jobpicks-aa86f1bb5459612b525b';const ping=o=>fetch('https://ntfy.sh/'+TOPIC,{method:'POST',body:JSON.stringify({...o,at:new Date().toISOString()})}).catch(()=>{});const LS='jobpicks-local-v1';
 const loc=()=>{try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}};const save=o=>{try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}};
 const base={jobs:[],companies:[],requests:[],prefs:''};const subs={};
 const view=n=>{const L=loc()[n]||{};const ids=new Set([...base[n].map(d=>d.id),...Object.keys(L)]);
@@ -181,8 +181,10 @@ const view=n=>{const L=loc()[n]||{};const ids=new Set([...base[n].map(d=>d.id),.
 const emit=n=>(subs[n]||[]).forEach(cb=>cb({docs:view(n)}));
 const ready=fetch('jobs.json?v='+Date.now()).then(r=>r.json()).then(j=>{base.jobs=j.jobs||[];base.companies=j.companies||[];base.requests=j.requests||[];base.prefs=j.prefs||''}).catch(()=>{});
 const write=(path,data)=>{const [n,id]=path.split('/');const all=loc();all[n]=all[n]||{};all[n][id]={...(all[n][id]||{}),...data};save(all);emit(n);
- if(n==='requests'&&data.status==='requested'){const j=(base.jobs.find(d=>d.id===id))||{};
-  location.href='mailto:'+TO+'?subject='+encodeURIComponent('Tailor CV: '+(j.company||'')+' – '+(j.title||'')+' ['+id+']')+'&body='+encodeURIComponent('Please tailor the CV and cover letter for this job:\n'+(j.url||'')+'\n\nJob id: '+id+'\n')}};
+ const j=(base.jobs.find(d=>d.id===id))||{};
+ if(n==='requests'&&data.status==='requested')ping({type:'tailor',jobId:id,title:j.title||'',company:j.company||'',url:j.url||''});
+ else if(n==='jobs'&&('status' in data||'skipReason' in data||'note' in data||'deadline' in data))ping({type:'mark',jobId:id,data});
+ else if(n==='companies')ping({type:'company',id,data});};
 window.claude={use:async()=>{await ready;return{
  collection:n=>({onSnapshot:cb=>{(subs[n]=subs[n]||[]).push(cb);cb({docs:view(n)})}}),
  doc:p=>({onSnapshot:cb=>{if(p==='meta/prefs')cb({exists:!!base.prefs,data:()=>({text:base.prefs})})},update:async d=>write(p,d),set:async d=>write(p,d)})}}};
