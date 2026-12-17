@@ -171,9 +171,11 @@ footer{border-top:1px solid var(--line);padding-top:12px;padding-bottom:40px;col
     <p id="prefs"></p>
   </details>
 </main>
-<footer id="foot">Your marks and notes are saved on this device only. Your marks and notes are saved on this device. Automatic CV requests are being set up.</footer>
+<footer id="foot">Your marks and notes are saved on this device only. Your marks and notes are saved on this device; marks and CV requests are also sent to Claude (picked up within about an hour, 8:00–22:00 Berlin).</footer>
 <script>
-(()=>{const TOPIC='jobpicks-aa86f1bb5459612b525b';const ping=o=>fetch('https://ntfy.sh/'+TOPIC,{method:'POST',body:JSON.stringify({...o,at:new Date().toISOString()})}).catch(()=>{});const LS='jobpicks-local-v1';
+(()=>{const KEY='a0137218-c294-4f96-96f2-56b5b4e84df5';const ping=o=>{const kind=o.type==='tailor'?'TAILOR':o.type==='company'?'COMPANY':'MARK';const id=o.jobId||o.id||'';
+ fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+ body:JSON.stringify({access_key:KEY,subject:'[job-picks] '+kind+' '+id,from_name:'Job picks dashboard',message:JSON.stringify({...o,at:new Date().toISOString()})})}).catch(()=>{})};const LS='jobpicks-local-v1';
 const loc=()=>{try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}};const save=o=>{try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}};
 const base={jobs:[],companies:[],requests:[],prefs:''};const subs={};
 const view=n=>{const L=loc()[n]||{};const ids=new Set([...base[n].map(d=>d.id),...Object.keys(L)]);
@@ -183,7 +185,7 @@ const ready=fetch('jobs.json?v='+Date.now()).then(r=>r.json()).then(j=>{base.job
 const write=(path,data)=>{const [n,id]=path.split('/');const all=loc();all[n]=all[n]||{};all[n][id]={...(all[n][id]||{}),...data};save(all);emit(n);
  const j=(base.jobs.find(d=>d.id===id))||{};
  if(n==='requests'&&data.status==='requested')ping({type:'tailor',jobId:id,title:j.title||'',company:j.company||'',url:j.url||''});
- else if(n==='jobs'&&('status' in data||'skipReason' in data||'note' in data||'deadline' in data))ping({type:'mark',jobId:id,data});
+ else if(n==='jobs'&&('status' in data||'skipReason' in data))ping({type:'mark',jobId:id,data});
  else if(n==='companies')ping({type:'company',id,data});};
 window.claude={use:async()=>{await ready;return{
  collection:n=>({onSnapshot:cb=>{(subs[n]=subs[n]||[]).push(cb);cb({docs:view(n)})}}),
@@ -200,7 +202,7 @@ let jobs=[],reqs={},comps={},filter='all',onlyHigh=false,day='',sort='rec',secto
 const STAGES=[['apply','To apply'],['applied','Applied'],['interview','Interview'],['offer','Offer'],['rejected','Rejected'],['skip','Not interested']];
 const STL={new:'Not reviewed',apply:'To apply',applied:'Applied',interview:'Interview',offer:'Offer',rejected:'Rejected',skip:'Not interested'};
 const REASONS=['Salary too low','Location','Level','Sector','Language','Company','Other'];
-const REQ={requested:'Saved — not connected to Claude yet',working:'Claude is tailoring the CV…',ready:'CV and cover letter are ready',failed:'Request failed — Claude will retry'};
+const REQ={requested:'Request sent — Claude picks it up within the hour',working:'Claude is tailoring the CV…',ready:'CV and cover letter are ready',failed:'Request failed — Claude will retry'};
 const PRW={high:0,medium:1,low:2};
 const salTop=s=>{const n=String(s||'').match(/\d+/g);return n?Math.max(...n.map(Number).filter(x=>x<1000)):-1};
 const today=()=>{const d=new Date();d.setHours(0,0,0,0);return d};
