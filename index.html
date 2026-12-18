@@ -88,6 +88,10 @@ button:focus-visible,select:focus-visible,a:focus-visible,textarea:focus-visible
 .meter.appeal .fill{background:var(--red)}
 .tailor{min-height:48px;padding:0 14px;border:0;background:var(--red);color:#fff;font-weight:700;cursor:pointer;text-align:center}
 .tailor[disabled]{background:var(--mute);cursor:default}
+.quick{min-height:40px;padding:0 12px;border:0;background:var(--red);color:#fff;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.quick.done{min-height:0;padding:0;background:none;color:var(--mute);cursor:inherit}
+#toast{position:fixed;left:14px;right:14px;bottom:14px;max-width:560px;margin:auto;padding:14px 16px;background:#7a1f1f;color:#fff;font-weight:700;z-index:9}
+#toast[hidden]{display:none}
 .req{font-size:14px;color:var(--mute);margin:0}
 .lbl{font-size:13px;color:var(--mute);margin:4px 0 -4px}
 .status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
@@ -174,19 +178,21 @@ footer{border-top:1px solid var(--line);padding-top:12px;padding-bottom:40px;col
 <footer id="foot">Your marks and notes are saved on this device only. Your marks and notes are saved on this device; marks and CV requests are also sent to Claude (picked up within about an hour, 8:00–22:00 Berlin).</footer>
 <script>
 (()=>{const KEY='a0137218-c294-4f96-96f2-56b5b4e84df5';const ping=o=>{const kind=o.type==='tailor'?'TAILOR':o.type==='company'?'COMPANY':'MARK';const id=o.jobId||o.id||'';
- fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
- body:JSON.stringify({access_key:KEY,subject:'[job-picks] '+kind+' '+id,from_name:'Job picks dashboard',message:JSON.stringify({...o,at:new Date().toISOString()})})}).catch(()=>{})};const LS='jobpicks-local-v1';
+ const go=n=>fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+ body:JSON.stringify({access_key:KEY,subject:'[job-picks] '+kind+' '+id,from_name:'Job picks dashboard',message:JSON.stringify({...o,at:new Date().toISOString()})})}).then(r=>{if(!r.ok)throw new Error('HTTP '+r.status)}).catch(e=>{if(n<2)return new Promise(f=>setTimeout(f,2500*(n+1))).then(()=>go(n+1));throw e});return go(0)};const LS='jobpicks-local-v1';
 const loc=()=>{try{return JSON.parse(localStorage.getItem(LS)||'{}')}catch(e){return {}}};const save=o=>{try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}};
 const base={jobs:[],companies:[],requests:[],prefs:''};const subs={};
 const view=n=>{const L=loc()[n]||{};const ids=new Set([...base[n].map(d=>d.id),...Object.keys(L)]);
  return [...ids].map(id=>{const b=base[n].find(d=>d.id===id)||{};const d=n==='requests'&&b.id?{...L[id],...b}:{...b,...(L[id]||{})};delete d.id;return {id,data:()=>d}}).filter(x=>Object.keys(x.data()).length)};
 const emit=n=>(subs[n]||[]).forEach(cb=>cb({docs:view(n)}));
 const ready=fetch('jobs.json?v='+Date.now()).then(r=>r.json()).then(j=>{base.jobs=j.jobs||[];base.companies=j.companies||[];base.requests=j.requests||[];base.prefs=j.prefs||''}).catch(()=>{});
-const write=(path,data)=>{const [n,id]=path.split('/');const all=loc();all[n]=all[n]||{};all[n][id]={...(all[n][id]||{}),...data};save(all);emit(n);
- const j=(base.jobs.find(d=>d.id===id))||{};
- if(n==='requests'&&data.status==='requested')ping({type:'tailor',jobId:id,title:j.title||'',company:j.company||'',url:j.url||''});
- else if(n==='jobs'&&('status' in data||'skipReason' in data))ping({type:'mark',jobId:id,data});
- else if(n==='companies')ping({type:'company',id,data});};
+const write=async(path,data)=>{const [n,id]=path.split('/');const j=(base.jobs.find(d=>d.id===id))||{};
+ // a CV request is stored as sent only after delivery is confirmed, otherwise the button comes back with an error
+ if(n==='requests'&&data.status==='requested')await ping({type:'tailor',jobId:id,title:j.title||'',company:j.company||'',url:j.url||''});
+ const all=loc();all[n]=all[n]||{};all[n][id]={...(all[n][id]||{}),...data};save(all);emit(n);
+ if(n==='requests')return;
+ if(n==='jobs'&&('status' in data||'skipReason' in data))ping({type:'mark',jobId:id,data}).catch(()=>{});
+ else if(n==='companies')ping({type:'company',id,data}).catch(()=>{});};
 window.claude={use:async()=>{await ready;return{
  collection:n=>({onSnapshot:cb=>{(subs[n]=subs[n]||[]).push(cb);cb({docs:view(n)})}}),
  doc:p=>({onSnapshot:cb=>{if(p==='meta/prefs')cb({exists:!!base.prefs,data:()=>({text:base.prefs})})},update:async d=>write(p,d),set:async d=>write(p,d)})}}};
@@ -242,6 +248,11 @@ function reqBlock(j){
   if(!r)return `<button class="tailor" data-tailor>Tailor CV + cover letter</button>`;
   return `<button class="tailor" disabled>${esc(REQ[r.status]||r.status)}</button>${r.result?`<p class="req">${esc(r.result)}</p>`:''}`;
 }
+const REQS={requested:'CV requested',working:'CV in progress',ready:'CV ready ✓',failed:'Request failed'};
+function quick(j){
+  const r=reqs[j.id];
+  return r?`<span class="quick done">${esc(REQS[r.status]||r.status)}</span>`:`<button class="quick" data-tailor aria-label="Tailor CV and cover letter for ${esc(j.title)}">Tailor CV</button>`;
+}
 function pool(){return jobs.filter(j=>day==='all'||j.date===day)}
 function render(){
   renderFunnel();renderAlerts();renderTargets();
@@ -266,7 +277,7 @@ function render(){
         <span class="ttl"><b>${esc(j.title)}</b><span>${tg?'<span class="star">★</span> ':''}${esc(j.company)} · ${esc(j.location)}</span>${due&&daysLeft(j.deadline)<=7?`<br><span class="due">${esc(due)}</span>`:''}</span>
         <span class="sal">${esc(j.salary||'No salary data')}<small>${esc(j.sector||'')}</small></span>
         <span class="sc">Fit <b>${esc(j.fit)}</b><br>Appeal <b>${esc(j.appeal)}</b></span>
-        <span class="badges"><span class="pr ${esc(j.priority)}">${esc(j.priority)} priority</span><span class="st ${esc(st)}">${esc(STL[st]||st)}</span></span>
+        <span class="badges"><span class="pr ${esc(j.priority)}">${esc(j.priority)} priority</span><span class="st ${esc(st)}">${esc(STL[st]||st)}</span>${quick(j)}</span>
       </summary>
       <div class="body">
         <div>
@@ -303,7 +314,12 @@ function render(){
       </div>
     </details>`}).join('');
 }
-function fail(){$('foot').textContent='Could not save on this device.'}
+function fail(){
+  const m='Could not send this. Check your connection and tap the button again.';
+  $('foot').textContent=m;let t=$('toast');
+  if(!t){t=document.createElement('div');t.id='toast';t.setAttribute('role','alert');document.body.append(t)}
+  t.textContent=m;t.hidden=false;clearTimeout(fail.t);fail.t=setTimeout(()=>t.hidden=true,8000);
+}
 async function setField(id,data){if(!db)return;try{await db.doc('jobs/'+id).update(data)}catch(e){fail()}}
 $('list').addEventListener('toggle',e=>{const d=e.target;if(!d.matches?.('details.job'))return;d.open?open.add(d.dataset.id):open.delete(d.dataset.id)},true);
 $('list').addEventListener('click',async e=>{
@@ -324,10 +340,11 @@ $('list').addEventListener('click',async e=>{
     try{await db.doc('companies/'+k).set({name:j.company,target:on,reason:on?'Starred on the dashboard':'Unstarred',addedAt:now})}catch(err){fail()}
     return}
   if(e.target.closest('[data-tailor]')&&db){
+    e.preventDefault();
     reqs[id]={status:'requested'};render();
     try{
       await db.doc('requests/'+id).set({jobId:id,title:j.title,company:j.company,url:j.url||'',careersUrl:j.careersUrl||'',status:'requested',requestedAt:now});
-      if(!['applied','interview','offer'].includes(j.status)){j.status='apply';setField(id,{status:'apply',statusAt:now})}
+      if(!['applied','interview','offer'].includes(j.status)){j.status='apply';setField(id,{status:'apply',statusAt:now,at_apply:now,tailor:true})}
     }catch(err){delete reqs[id];render();fail()}
   }
 });

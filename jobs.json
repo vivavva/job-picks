@@ -247,7 +247,7 @@
    "salaryBasis": "Estimate from Payscale Germany: Supply Chain Manager average ≈ €64k (top 10% ≈ €88k), Senior Supply Chain Manager average ≈ €76k. No ADM figure. Low–medium confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "apply",
    "summary": "Owns the strategy for ADM's outsourced warehouse and logistics network across EMEA and APAC: locations, capacity planning, transport flows and business cases for network changes.",
    "title": "Manager, 3PL Network Strategy EMEA & APAC",
    "url": "https://www.linkedin.com/jobs/view/4494681176",
@@ -272,7 +272,7 @@
    "salaryBasis": "Estimate from Levels.fyi, Amazon Luxembourg Program Manager total comp: L5 ≈ €87k, L6 ≈ €135k. Medium confidence.",
    "sector": "Logistics",
    "source": "Amazon careers",
-   "status": "new",
+   "status": "apply",
    "summary": "Decides what Amazon's EU inbound network looks like in 2–3 years: which types of sites to build, where, with what capacity, and in what order to launch them.",
    "title": "Sr. Program Manager, Inbound Strategy, Long Term Network Planning",
    "url": "https://atoz.amazon/en-us/jobs/job/10498640",
@@ -426,7 +426,7 @@
    "salaryBasis": "Estimate from a separate MSF Germany project manager posting in Berlin: €4,020–5,084/month + 13th salary. This role may be graded higher; the package depends on the hiring office. Low confidence.",
    "sector": "Humanitarian",
    "source": "ReliefWeb",
-   "status": "new",
+   "status": "apply",
    "summary": "Builds the business case and roadmap for how MSF plans demand and stock of medical supplies across 7 operational directorates and 3 supply centres, with shared KPIs and dashboards.",
    "title": "Demand Planning & Stock Management Program Manager",
    "url": "https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager",
@@ -459,7 +459,14 @@
    "why": "Project management with external contractors, reporting and budgets; Italian citizenship qualifies him (NATO member state). Luxembourg."
   }
  ],
- "companies": [],
+ "companies": [
+  {
+   "id": "m-decins-sans-fronti-res",
+   "name": "Médecins Sans Frontières (MSF International)",
+   "target": true,
+   "reason": "Starred on the dashboard"
+  }
+ ],
  "requests": [
   {
    "id": "2026-12-17-amazon-carrier-mix",
@@ -495,6 +502,24 @@
    "title": "Regional Operations Manager, Nordics",
    "url": "https://se.linkedin.com/jobs/view/nordics-regional-operations-manager-m-f-d-at-roadsurfer-4501940747",
    "via": "email"
+  },
+  {
+   "id": "2026-12-18-adm-3pl-network-strategy",
+   "jobId": "2026-12-18-adm-3pl-network-strategy",
+   "status": "ready",
+   "result": "CV + cover letter ready; gap: warehousing and 3PL contracts. Files are with Vika."
+  },
+  {
+   "id": "2026-12-18-msf-demand-planning",
+   "jobId": "2026-12-18-msf-demand-planning",
+   "status": "ready",
+   "result": "CV + cover letter ready; gap: medical stock, ERP and humanitarian experience. Apply by 10 January. Files are with Vika."
+  },
+  {
+   "id": "2026-12-18-amazon-long-term-network-planning",
+   "jobId": "2026-12-18-amazon-long-term-network-planning",
+   "status": "ready",
+   "result": "CV + cover letter ready; gap: warehouse/inventory supply chain. On 19 Dec the job page said 'not available' - check before applying. Files are with Vika."
   }
  ]
 }
