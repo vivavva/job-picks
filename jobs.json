@@ -611,7 +611,7 @@
    "salaryBasis": "Stated in the posting. High confidence.",
    "sector": "Mobility startup",
    "source": "The Hub",
-   "status": "new",
+   "status": "apply",
    "summary": "First person in GoMore's new Portuguese business: leads the 2027 launch from Copenhagen, then sets up the Lisbon office and team.",
    "title": "Portugal Market Specialist (market launch)",
    "url": "https://thehub.io/jobs/6b252dffae8b6ad8e0412328",
@@ -861,6 +861,12 @@
    "title": "Demand Planning & Stock Management Program Manager",
    "url": "https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager",
    "via": "public"
+  },
+  {
+   "id": "2026-12-20-gomore-portugal-market-launch",
+   "jobId": "2026-12-20-gomore-portugal-market-launch",
+   "status": "ready",
+   "result": "CV + cover letter ready (match 55 → 68/100); gap: direct sales and customer care. Apply on The Hub by 15 January. Files are with Vika."
   }
  ]
 }
