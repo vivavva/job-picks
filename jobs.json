@@ -21,11 +21,16 @@
    "salaryBasis": "Levels.fyi, Amazon Luxembourg Program Manager: L5 ≈ €87k, L6 ≈ €135k total comp; Payscale base ≈ €82k. Medium confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Capacity management for Amazon's European large-item delivery network. Full description not yet checked.",
    "title": "Supply Chain Manager, Capacity Execution (AMXL EU)",
    "url": "https://lu.linkedin.com/jobs/view/supply-chain-manager-capacity-execution-amxl-eu-supply-chain-execution-at-amazon-4501398941",
-   "why": "Manager level, network capacity management, Luxembourg."
+   "why": "Manager level, network capacity management, Luxembourg.",
+   "statusAt": "2026-12-21T18:30:00Z",
+   "at_applied": "2026-12-21T18:30:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-21T18:30:00Z",
+   "tailor": true
   },
   {
    "id": "2026-12-17-amazon-carrier-mix",
@@ -898,6 +903,16 @@
    "jobId": "2026-12-18-ifrc-supply-chain-partnerships",
    "status": "ready",
    "result": "CV + cover letter ready (match 38 → 50/100); gap: humanitarian response experience. Closes 22 December, 23:59 Geneva time. Files are with Vika."
+  },
+  {
+   "id": "2026-12-17-amazon-capacity-execution",
+   "jobId": "2026-12-17-amazon-capacity-execution",
+   "title": "Supply Chain Manager, Capacity Execution (AMXL EU)",
+   "company": "Amazon",
+   "url": "https://lu.linkedin.com/jobs/view/supply-chain-manager-capacity-execution-amxl-eu-supply-chain-execution-at-amazon-4501398941",
+   "status": "ready",
+   "via": "chat",
+   "result": "CV + cover letter sent to Renato (match ~50 → 58/100); gaps: labour planning, SQL, VBA not claimed."
   }
  ]
 }
