@@ -406,7 +406,7 @@
    "salaryBasis": "The posting gives no grade or salary, and no published figure was found.",
    "sector": "Humanitarian",
    "source": "ReliefWeb",
-   "status": "new",
+   "status": "applied",
    "summary": "Coordinates emergency logistics capacity across National Societies and builds partnerships with private companies for transport, airlift and warehousing.",
    "title": "Coordinator, Supply Chain Strategic Partnerships",
    "url": "https://reliefweb.int/job/4241735/coordinator-supply-chain-strategic-partnerships",
@@ -873,6 +873,12 @@
    "jobId": "2026-12-20-instabee-first-middle-mile",
    "status": "ready",
    "result": "CV + cover letter ready (match 60 → 72/100); gap: quantitative degree, parcel logistics. Recruiters are back on 7 January. Files are with Vika."
+  },
+  {
+   "id": "2026-12-18-ifrc-supply-chain-partnerships",
+   "jobId": "2026-12-18-ifrc-supply-chain-partnerships",
+   "status": "ready",
+   "result": "CV + cover letter ready (match 38 → 50/100); gap: humanitarian response experience. Closes 22 December, 23:59 Geneva time. Files are with Vika."
   }
  ]
 }
