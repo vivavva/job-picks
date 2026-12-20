@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "prefs": "Current preferences: transport networks and planning; Eurail/Interrail, BlaBlaCar, Eurowings; aviation, rail, cruise and shipping; Luxembourg, Italy, the Nordics (especially Denmark). Not shown: entry-level roles, the UK, roles requiring German, salary below €60k (Luxembourg below €50k).",
  "jobs": [
   {
@@ -47,12 +47,14 @@
    "salaryBasis": "Estimate from Levels.fyi, Amazon Luxembourg total comp: analyst L4 ≈ €57k, L5 ≈ €86k. Medium confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "applied",
-   "statusAt": "2026-12-18T10:42:09.075Z",
+   "status": "test",
+   "statusAt": "2026-12-21T18:00:00Z",
    "summary": "Owns the carrier mix strategy for last-mile delivery across Europe on a 1–3 year horizon: models, pilots, business cases and VP-level reporting.",
    "title": "EU Last Mile, Carrier Mix Analyst, Long-Term Planning & Strategy",
    "url": "https://lu.linkedin.com/jobs/view/eu-last-mile-carrier-mix-analyst-long-term-planning-and-strategy-eu-operations-at-amazon-4503237776",
-   "why": "Same type of work as at Flix: business cases for new lines, working with partner carriers, allocating budget across the network. Based in Luxembourg."
+   "why": "Same type of work as at Flix: business cases for new lines, working with partner carriers, allocating budget across the network. Based in Luxembourg.",
+   "at_test": "2026-12-21T18:00:00Z",
+   "next": "Online test done 21 Dec; waiting for Amazon's reply. He agreed to be considered for other Amazon roles."
   },
   {
    "id": "2026-12-17-challenge-network-planning",
@@ -98,11 +100,13 @@
    "salaryBasis": "Estimate from Indeed Belgium (DHL Supervisor ≈ €4.3k/month) and a similar DHL posting at €3.4–5.4k/month; Belgium pays ≈ 13.9 salaries a year. Low confidence; may sit near the floor.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Real-time control of DHL's European road network: transport plans, sector consolidation, rerouting, reports and Power BI dashboards.",
    "title": "EU Road Network Supervisor",
    "url": "https://be.linkedin.com/jobs/view/eu-road-network-supervisor-m-f-d-at-dhl-express-4498175076",
-   "why": "Direct overlap with the Flix bus network: balancing cost and service quality, coordinating with carriers, Power BI."
+   "why": "Direct overlap with the Flix bus network: balancing cost and service quality, coordinating with carriers, Power BI.",
+   "statusAt": "2026-12-20T18:59:07.143Z",
+   "at_applied": "2026-12-20T18:59:07.143Z"
   },
   {
    "id": "2026-12-17-iberia-ops-planning",
@@ -251,12 +255,14 @@
    "salaryBasis": "Estimate from Payscale Germany: Supply Chain Manager average ≈ €64k (top 10% ≈ €88k), Senior Supply Chain Manager average ≈ €76k. No ADM figure. Low–medium confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "apply",
-   "statusAt": "2026-12-18T21:32:30Z",
+   "status": "applied",
+   "statusAt": "2026-12-21T18:00:00Z",
    "summary": "Owns the strategy for ADM's outsourced warehouse and logistics network across EMEA and APAC: locations, capacity planning, transport flows and business cases for network changes.",
    "title": "Manager, 3PL Network Strategy EMEA & APAC",
    "url": "https://www.linkedin.com/jobs/view/4494681176",
-   "why": "Network strategy, capacity planning, business cases and working with external partners — the same toolkit as planning the Flix network with partner operators."
+   "why": "Network strategy, capacity planning, business cases and working with external partners — the same toolkit as planning the Flix network with partner operators.",
+   "at_applied": "2026-12-21T18:00:00Z",
+   "autoApplied": true
   },
   {
    "id": "2026-12-18-amazon-long-term-network-planning",
@@ -277,12 +283,13 @@
    "salaryBasis": "Estimate from Levels.fyi, Amazon Luxembourg Program Manager total comp: L5 ≈ €87k, L6 ≈ €135k. Medium confidence.",
    "sector": "Logistics",
    "source": "Amazon careers",
-   "status": "apply",
-   "statusAt": "2026-12-18T21:26:24.328Z",
+   "status": "skip",
+   "statusAt": "2026-12-21T18:00:00Z",
    "summary": "Decides what Amazon's EU inbound network looks like in 2–3 years: which types of sites to build, where, with what capacity, and in what order to launch them.",
    "title": "Sr. Program Manager, Inbound Strategy, Long Term Network Planning",
    "url": "https://atoz.amazon/en-us/jobs/job/10498640",
-   "why": "Pure network planning at strategy level: where capacity goes, launch sequence, budget trade-offs and business cases — what he did for the Flix network, with warehouses instead of bus lines."
+   "why": "Pure network planning at strategy level: where capacity goes, launch sequence, budget trade-offs and business cases — what he did for the Flix network, with warehouses instead of bus lines.",
+   "skipReason": "Job closed on Amazon's site before he applied"
   },
   {
    "id": "2026-12-18-amazon-procurement-launch-expansion",
@@ -406,11 +413,15 @@
    "salaryBasis": "The posting gives no grade or salary, and no published figure was found.",
    "sector": "Humanitarian",
    "source": "ReliefWeb",
-   "status": "apply",
+   "status": "applied",
    "summary": "Coordinates emergency logistics capacity across National Societies and builds partnerships with private companies for transport, airlift and warehousing.",
    "title": "Coordinator, Supply Chain Strategic Partnerships",
    "url": "https://reliefweb.int/job/4241735/coordinator-supply-chain-strategic-partnerships",
-   "why": "Managing a network of partners, negotiating capacity and agreements, and writing business cases — like his work with partner operators such as Catedral."
+   "why": "Managing a network of partners, negotiating capacity and agreements, and writing business cases — like his work with partner operators such as Catedral.",
+   "statusAt": "2026-12-21T18:00:00Z",
+   "at_applied": "2026-12-21T18:00:00Z",
+   "autoApplied": true,
+   "note": "CV sent 20 Dec, marked Applied automatically. Closes 22 Dec 23:59 Geneva."
   },
   {
    "id": "2026-12-18-msf-demand-planning",
@@ -432,12 +443,14 @@
    "salaryBasis": "Estimate from a separate MSF Germany project manager posting in Berlin: €4,020–5,084/month + 13th salary. This role may be graded higher; the package depends on the hiring office. Low confidence.",
    "sector": "Humanitarian",
    "source": "ReliefWeb",
-   "status": "apply",
-   "statusAt": "2026-12-18T21:27:29.138Z",
+   "status": "applied",
+   "statusAt": "2026-12-21T18:00:00Z",
    "summary": "Builds the business case and roadmap for how MSF plans demand and stock of medical supplies across 7 operational directorates and 3 supply centres, with shared KPIs and dashboards.",
    "title": "Demand Planning & Stock Management Program Manager",
    "url": "https://reliefweb.int/job/4243184/demand-planning-and-stock-management-program-manager",
-   "why": "Business cases, aligning many partner organisations on one plan, KPIs and dashboards — close to how he ran network planning with partner operators at Flix."
+   "why": "Business cases, aligning many partner organisations on one plan, KPIs and dashboards — close to how he ran network planning with partner operators at Flix.",
+   "at_applied": "2026-12-21T18:00:00Z",
+   "autoApplied": true
   },
   {
    "id": "2026-12-18-nspa-logistics-officer",
@@ -611,11 +624,14 @@
    "salaryBasis": "Stated in the posting. High confidence.",
    "sector": "Mobility startup",
    "source": "The Hub",
-   "status": "apply",
+   "status": "applied",
    "summary": "First person in GoMore's new Portuguese business: leads the 2027 launch from Copenhagen, then sets up the Lisbon office and team.",
    "title": "Portugal Market Specialist (market launch)",
    "url": "https://thehub.io/jobs/6b252dffae8b6ad8e0412328",
-   "why": "Native Portuguese, experience launching a mobility network in a Portuguese-speaking market, and partner building. Few candidates combine these."
+   "why": "Native Portuguese, experience launching a mobility network in a Portuguese-speaking market, and partner building. Few candidates combine these.",
+   "statusAt": "2026-12-21T18:00:00Z",
+   "at_applied": "2026-12-21T18:00:00Z",
+   "autoApplied": true
   },
   {
    "id": "2026-12-20-instabee-first-middle-mile",
@@ -636,11 +652,14 @@
    "salaryBasis": "Glassdoor, Operations Manager in Stockholm (generic, not Instabee): base ≈ SEK 40–55k/month, total pay up to ≈ SEK 79k/month. Low confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "apply",
+   "status": "applied",
    "summary": "Owns the strategy and design of Instabee's transport network between merchant warehouses and terminals in Sweden, Denmark, Finland, Norway and the Netherlands.",
    "title": "Operations Manager – First & Middle Mile",
    "url": "https://www.linkedin.com/jobs/view/4502972479",
-   "why": "The closest match today: designing a transport network and route structures across several countries with local teams, as he did for Flix in BR, PT, PL and FR."
+   "why": "The closest match today: designing a transport network and route structures across several countries with local teams, as he did for Flix in BR, PT, PL and FR.",
+   "statusAt": "2026-12-21T18:00:00Z",
+   "at_applied": "2026-12-21T18:00:00Z",
+   "autoApplied": true
   },
   {
    "id": "2026-12-20-jd-logistics-product-planning",

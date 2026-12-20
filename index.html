@@ -19,7 +19,7 @@ header{border-top:10px solid var(--red);box-shadow:inset 0 3px 0 0 var(--bg),ins
 h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0;font-weight:800;font-stretch:112%}
 h2.sec{font-size:20px;margin:26px 0 8px;font-weight:800}
 .sub{color:var(--mute);margin:6px 0 0}
-.funnel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:3px solid var(--red);border-bottom:1px solid var(--line);margin-top:18px}
+.funnel{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:3px solid var(--red);border-bottom:1px solid var(--line);margin-top:18px}
 .funnel button{all:unset;cursor:pointer;padding:12px 10px 12px 0;display:block}
 .funnel button:focus-visible{outline:3px solid var(--red)}
 .funnel b{display:block;font-size:clamp(26px,4.5vw,42px);line-height:1;font-weight:800;font-stretch:112%}
@@ -27,6 +27,8 @@ h2.sec{font-size:20px;margin:26px 0 8px;font-weight:800}
 .funnel .bar{height:6px;background:var(--soft);margin-top:8px}
 .funnel .bar i{display:block;height:6px;background:var(--ink)}
 .funnel .hot b{color:var(--gold)}.funnel .hot .bar i{background:var(--gold)}
+.funnel .bad b{color:var(--red)}.funnel .bad .bar i{background:var(--red)}
+.progress{margin-top:14px}.progress h2{font-size:18px;margin:0 0 6px}.progress li{margin:4px 0}.progress button{all:unset;cursor:pointer;text-decoration:underline}
 .funnel .ok b{color:var(--green)}.funnel .ok .bar i{background:var(--green)}
 .rate{color:var(--mute);font-size:14px;margin:6px 0 0}
 .alerts{margin-top:18px;border-left:6px solid var(--gold);background:var(--soft);padding:4px 0 4px 14px}
@@ -64,7 +66,7 @@ button:focus-visible,select:focus-visible,a:focus-visible,textarea:focus-visible
 .pr.low{color:var(--mute)}
 .st{font-size:12px;padding:2px 8px;background:var(--soft)}
 .st.apply{background:var(--ink);color:var(--bg)}
-.st.applied,.st.interview{background:var(--green);color:#fff}
+.st.applied,.st.test,.st.interview{background:var(--green);color:#fff}
 .st.offer{background:var(--gold);color:#111}
 .job.skip>summary,.job.rejected>summary{opacity:.5}
 .body{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:20px;padding:4px 0 22px 52px}
@@ -97,7 +99,7 @@ button:focus-visible,select:focus-visible,a:focus-visible,textarea:focus-visible
 .status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .status button{min-height:44px;padding:0 4px;border:2px solid var(--line);background:var(--bg);cursor:pointer;font-size:14px}
 .status button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.status button.applied[aria-pressed=true],.status button.interview[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.status button.applied[aria-pressed=true],.status button.test[aria-pressed=true],.status button.interview[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
 .status button.offer[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#111}
 .status button.skip[aria-pressed=true],.status button.rejected[aria-pressed=true]{background:var(--mute);border-color:var(--mute);color:var(--bg)}
 .reasons{display:flex;flex-wrap:wrap;gap:6px}
@@ -144,6 +146,7 @@ footer{border-top:1px solid var(--line);padding-top:12px;padding-bottom:40px;col
   <p class="sub">Network planning, transport, logistics, aviation, rail, shipping and mobility roles across Europe (no UK). New picks every day at 17:30 Berlin time.</p>
   <div class="funnel" id="funnel"></div>
   <p class="rate" id="rate"></p>
+  <div class="alerts progress" id="progress" hidden></div>
   <div class="alerts" id="alerts" hidden></div>
 </header>
 <main>
@@ -167,7 +170,7 @@ footer{border-top:1px solid var(--line);padding-top:12px;padding-bottom:40px;col
   <details class="help">
     <summary>How this works</summary>
     <p><b>Open a row</b> for details: why the job fits, risks, deadline, contacts, links to the posting and the company's careers site.</p>
-    <p><b>Status</b> moves through To apply → Applied → Interview → Offer, or Rejected / Not interested. The funnel at the top counts every job across all days.</p>
+    <p><b>Status</b> moves through To apply → Applied → Test / screening → Interview → Offer, or Rejected / Not interested. The funnel at the top counts every job across all days.</p>
     <p><b>Not interested</b>: pick a reason in one click. Claude uses these reasons and the "To apply" marks to tune the Appeal score and future searches.</p>
     <p><b>Reminders</b> at the top flag high-priority jobs that close within 5 days and jobs marked "To apply" for more than 3 days without applying.</p>
     <p><b>Tailor my CV</b>: Claude audits his latest CV against the posting, adapts it and writes a short cover letter, without adding anything untrue. Tapping it sends the request to Claude automatically; the tailored files come back within a few hours.</p>
@@ -205,8 +208,8 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const safeUrl=u=>/^https:\/\//.test(u||'')?u:'';
 const slug=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').trim().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 let jobs=[],reqs={},comps={},filter='all',onlyHigh=false,day='',sort='rec',sector='',db=null;const open=new Set();
-const STAGES=[['apply','To apply'],['applied','Applied'],['interview','Interview'],['offer','Offer'],['rejected','Rejected'],['skip','Not interested']];
-const STL={new:'Not reviewed',apply:'To apply',applied:'Applied',interview:'Interview',offer:'Offer',rejected:'Rejected',skip:'Not interested'};
+const STAGES=[['apply','To apply'],['applied','Applied'],['test','Test / screening'],['interview','Interview'],['offer','Offer'],['rejected','Rejected'],['skip','Not interested']];
+const STL={new:'Not reviewed',apply:'To apply',applied:'Applied',test:'Test / screening',interview:'Interview',offer:'Offer',rejected:'Rejected',skip:'Not interested'};
 const REASONS=['Salary too low','Location','Level','Sector','Language','Company','Other'];
 const REQ={requested:'Request sent — Claude picks it up within the hour',working:'Claude is tailoring the CV…',ready:'CV and cover letter are ready',failed:'Request failed — Claude will retry'};
 const PRW={high:0,medium:1,low:2};
@@ -217,21 +220,27 @@ const daysLeft=s=>{const d=parseD(s);return d?Math.round((d-today())/864e5):null
 const meter=(cls,label,v)=>{const n=Math.max(0,Math.min(10,Number(v)||0));return `<div class="meter ${cls}"><div class="t"><span>${label}</span><b>${n}/10</b></div><div class="track"><div class="fill" style="width:${n*10}%"></div></div></div>`};
 const days=()=>[...new Set(jobs.map(j=>j.date))].sort().reverse();
 function fmtDay(d){const x=parseD(d);return x?x.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long'}):d}
-const reached=(j,k)=>{const o=['apply','applied','interview','offer'];const s=j.status||'new';if(s==='rejected')return o.indexOf(k)<=o.indexOf(j.rejectedAt||'applied');return o.indexOf(s)>=o.indexOf(k)&&o.indexOf(k)>=0};
+const reached=(j,k)=>{const o=['apply','applied','test','interview','offer'];const s=j.status||'new';if(s==='rejected')return o.indexOf(k)<=o.indexOf(j.rejectedAt||'applied');return o.indexOf(s)>=o.indexOf(k)&&o.indexOf(k)>=0};
 const isTarget=j=>!!comps[slug(j.company)]?.target;
 function dueText(j){const n=daysLeft(j.deadline);if(n===null)return '';if(n<0)return 'Closed';if(n===0)return 'Closes today';return `Closes in ${n} day${n>1?'s':''}`}
 function renderFunnel(){
   const all=jobs.length,c=k=>jobs.filter(j=>reached(j,k)).length;
-  const cells=[['all','Picked',all,''],['apply','To apply',c('apply'),''],['applied','Applied',c('applied'),'ok'],['interview','Interviews',c('interview'),'ok'],['offer','Offers',c('offer'),'hot'],['high','High priority',jobs.filter(j=>j.priority==='high').length,'hot']];
+  const cells=[['all','Picked',all,''],['apply','To apply',c('apply'),''],['applied','Applied',c('applied'),'ok'],['test','Test / screening',c('test'),'ok'],['interview','Interviews',c('interview'),'ok'],['offer','Offers',c('offer'),'hot'],['rejected','Rejected',jobs.filter(j=>j.status==='rejected').length,'bad']];
   $('funnel').innerHTML=cells.map(([q,l,n,cl])=>`<button class="${cl}" data-q="${q}"><b>${n}</b><span>${l}</span><div class="bar"><i style="width:${all?Math.round(n/all*100):0}%"></i></div></button>`).join('');
-  const ap=c('applied'),iv=c('interview'),rj=jobs.filter(j=>j.status==='rejected').length;
-  $('rate').textContent=ap?`Response rate: ${Math.round((iv+rj)/ap*100)}% of applications answered · ${Math.round(iv/ap*100)}% reached interview · ${rj} rejected.`:'Funnel fills in as you mark jobs Applied, Interview, Offer or Rejected.';
+  const ap=c('applied'),iv=c('test'),rj=jobs.filter(j=>j.status==='rejected').length;
+  $('rate').textContent=ap?`Response rate: ${Math.round((iv+rj)/ap*100)}% of applications answered · ${Math.round(iv/ap*100)}% moved past the application · ${rj} rejected.`:'Funnel fills in as you mark jobs Applied, Test, Interview, Offer or Rejected.';
+  renderProgress();
+}
+function renderProgress(){
+  const o=['test','interview','offer'];const m=jobs.filter(j=>o.includes(j.status)).sort((a,b)=>o.indexOf(b.status)-o.indexOf(a.status));
+  $('progress').hidden=!m.length;
+  $('progress').innerHTML=m.length?`<h2>Moving forward</h2><ul>${m.map(j=>`<li><button data-go="${esc(j.id)}">${esc(j.company)} — ${esc(j.title)}</button>: <b>${esc(STL[j.status])}</b>${j.next?' · next: '+esc(j.next):''}</li>`).join('')}</ul>`:'';
 }
 function renderAlerts(){
   const items=[];
   jobs.forEach(j=>{
     const s=j.status||'new',n=daysLeft(j.deadline);
-    if(['applied','interview','offer','rejected','skip'].includes(s))return;
+    if(['applied','test','interview','offer','rejected','skip'].includes(s))return;
     if(n!==null&&n>=0&&n<=5&&(j.priority==='high'||s==='apply'))items.push([n,j,`closes ${n===0?'today':`in ${n} day${n>1?'s':''}`}`]);
     else if(s==='apply'&&j.statusAt&&(Date.now()-Date.parse(j.statusAt))>3*864e5)items.push([99,j,'marked "To apply" more than 3 days ago']);
   });
@@ -329,9 +338,9 @@ $('list').addEventListener('click',async e=>{
   const b=e.target.closest('button[data-s]');
   if(b){
     const prev=j.status||'new',s=prev===b.dataset.s?'new':b.dataset.s,d={status:s,statusAt:now,['at_'+s]:now};
-    if(s==='rejected')d.rejectedAt=['interview','offer'].includes(prev)?prev:'applied';
+    if(s==='rejected')d.rejectedAt=['test','interview','offer'].includes(prev)?prev:'applied';
     Object.assign(j,d);render();setField(id,d);
-    if(['apply','applied','interview','offer'].includes(s)&&db&&!comps[slug(j.company)]){try{await db.doc('companies/'+slug(j.company)).set({name:j.company,target:true,reason:'Applied or planning to apply',addedAt:now})}catch(err){}}
+    if(['apply','applied','test','interview','offer'].includes(s)&&db&&!comps[slug(j.company)]){try{await db.doc('companies/'+slug(j.company)).set({name:j.company,target:true,reason:'Applied or planning to apply',addedAt:now})}catch(err){}}
     return}
   const r=e.target.closest('button[data-r]');
   if(r){j.skipReason=j.skipReason===r.dataset.r?'':r.dataset.r;render();setField(id,{skipReason:j.skipReason});return}
@@ -344,7 +353,7 @@ $('list').addEventListener('click',async e=>{
     reqs[id]={status:'requested'};render();
     try{
       await db.doc('requests/'+id).set({jobId:id,title:j.title,company:j.company,url:j.url||'',careersUrl:j.careersUrl||'',status:'requested',requestedAt:now});
-      if(!['applied','interview','offer'].includes(j.status)){j.status='apply';setField(id,{status:'apply',statusAt:now,at_apply:now,tailor:true})}
+      if(!['applied','test','interview','offer'].includes(j.status)){j.status='apply';setField(id,{status:'apply',statusAt:now,at_apply:now,tailor:true})}
     }catch(err){delete reqs[id];render();fail()}
   }
 });
@@ -355,11 +364,12 @@ $('list').addEventListener('change',e=>{
   if(e.target.matches('[data-deadline]')){j.deadline=e.target.value;setField(id,{deadline:e.target.value});render()}
 });
 $('alerts').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;day='all';filter='all';onlyHigh=false;open.add(b.dataset.go);render();$('job-'+b.dataset.go)?.scrollIntoView({block:'start'})});
+$('progress').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;day='all';filter='all';onlyHigh=false;open.add(b.dataset.go);render();$('job-'+b.dataset.go)?.scrollIntoView({block:'start'})});
 $('day').addEventListener('change',e=>{day=e.target.value;render()});
 $('sort').addEventListener('change',e=>{sort=e.target.value;render()});
 $('sector').addEventListener('change',e=>{sector=e.target.value;render()});
 $('chips').addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;filter=c.dataset.f;onlyHigh=false;render()});
-$('funnel').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(!b)return;const q=b.dataset.q;day='all';onlyHigh=q==='high';filter=['apply','applied','interview','offer'].includes(q)?q:'all';render()});
+$('funnel').addEventListener('click',e=>{const b=e.target.closest('button[data-q]');if(!b)return;const q=b.dataset.q;day='all';onlyHigh=false;filter=['apply','applied','test','interview','offer','rejected'].includes(q)?q:'all';render()});
 addEventListener('claude:export',e=>e.detail.setRows('#list',pool().map(j=>({'Job':j.title,'Company':j.company,'Location':j.location,'Sector':j.sector,'Salary':j.salary,'Deadline':j.deadline||'','Fit':j.fit,'Appeal':j.appeal,'Priority':j.priority,'Status':STL[j.status||'new'],'Skip reason':j.skipReason||'','Why':j.why,'Risks':j.risks,'Contacts':j.contacts||'','Posting':j.url,'Careers site':j.careersUrl,'Note':j.note||''}))));
 const timer=setTimeout(()=>{if(!jobs.length)$('list').innerHTML='<p class="empty">Could not load the data. Check your connection and reload.</p>'},10000);
 const editing=()=>document.activeElement?.matches?.('[data-note],[data-deadline]');
