@@ -636,7 +636,7 @@
    "salaryBasis": "Glassdoor, Operations Manager in Stockholm (generic, not Instabee): base ≈ SEK 40–55k/month, total pay up to ≈ SEK 79k/month. Low confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "apply",
    "summary": "Owns the strategy and design of Instabee's transport network between merchant warehouses and terminals in Sweden, Denmark, Finland, Norway and the Netherlands.",
    "title": "Operations Manager – First & Middle Mile",
    "url": "https://www.linkedin.com/jobs/view/4502972479",
@@ -867,6 +867,12 @@
    "jobId": "2026-12-20-gomore-portugal-market-launch",
    "status": "ready",
    "result": "CV + cover letter ready (match 55 → 68/100); gap: direct sales and customer care. Apply on The Hub by 15 January. Files are with Vika."
+  },
+  {
+   "id": "2026-12-20-instabee-first-middle-mile",
+   "jobId": "2026-12-20-instabee-first-middle-mile",
+   "status": "ready",
+   "result": "CV + cover letter ready (match 60 → 72/100); gap: quantitative degree, parcel logistics. Recruiters are back on 7 January. Files are with Vika."
   }
  ]
 }
