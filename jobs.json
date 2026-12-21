@@ -842,11 +842,15 @@
    "salaryBasis": "Estimate: Glassdoor/Berlin startup ranges for Business Development / Expansion Manager; not stated. Low confidence.",
    "sector": "Mobility",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Own the build-out of Distribusion's airport-transfer operator network across Europe: prioritise markets, sign transport-operator partnerships, launch and grow them.",
    "title": "Expansion Manager, Airport Transfers",
    "url": "https://www.linkedin.com/jobs/view/4504806706",
-   "why": "Very close to his Flix work: choosing markets, negotiating with partner bus operators, launching new lines and owning results afterwards. It is in Berlin or remote, at a ground-transport marketplace (bus, rail, ferry), and Flibco-like airport shuttles are on the watch list."
+   "why": "Very close to his Flix work: choosing markets, negotiating with partner bus operators, launching new lines and owning results afterwards. It is in Berlin or remote, at a ground-transport marketplace (bus, rail, ferry), and Flibco-like airport shuttles are on the watch list.",
+   "statusAt": "2026-12-21T17:40:00Z",
+   "at_applied": "2026-12-21T17:40:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-21T17:40:00Z"
   },
   {
    "id": "2026-12-21-drc-supply-chain-localisation-advisor",
@@ -868,11 +872,16 @@
    "salaryBasis": "Estimate: DRC HQ advisor band in Copenhagen (Glassdoor DRC Copenhagen advisors); not stated. Low confidence.",
    "sector": "Humanitarian",
    "source": "Impactpool / LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "HQ advisor shaping how DRC's supply chain works with local partner organisations: partner assessment and tiering, co-leading an inter-agency workstream with UNICEF, and turning evidence into policy.",
    "title": "Global Supply Chain Localisation Advisor",
    "url": "https://www.impactpool.org/jobs/1254652",
-   "why": "The role is built on partnerships: assessing partners, deciding who can carry what and setting up proportionate oversight. That is like his work with Flix partner operators (capacity, terms, approvals). It is in Copenhagen and the employer has a social mission."
+   "why": "The role is built on partnerships: assessing partners, deciding who can carry what and setting up proportionate oversight. That is like his work with Flix partner operators (capacity, terms, approvals). It is in Copenhagen and the employer has a social mission.",
+   "statusAt": "2026-12-21T17:40:00Z",
+   "at_applied": "2026-12-21T17:40:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-21T17:40:00Z",
+   "note": "Upload degree certificate with the application. Closes 7 Jan."
   },
   {
    "id": "2026-12-21-knauf-network-design-analyst",
@@ -918,11 +927,15 @@
    "salaryBasis": "Estimate: Swiss logistics/transport manager pay in Geneva (lohnrechner/Glassdoor); not stated. Low confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Group-level role driving MEDLOG's trucking strategy worldwide: optimise road transport programmes, guide local fleet managers on routing and utilisation, and plan truck investment.",
    "title": "Truck Fleet Supervisor (global trucking strategy)",
    "url": "https://www.linkedin.com/jobs/view/4502895859",
-   "why": "Combines road-network strategy with managing partner operators across many countries, much like running Flix's network with partner operators. MSC is on the always-watch list, and Switzerland is a priority country."
+   "why": "Combines road-network strategy with managing partner operators across many countries, much like running Flix's network with partner operators. MSC is on the always-watch list, and Switzerland is a priority country.",
+   "statusAt": "2026-12-21T17:40:00Z",
+   "at_applied": "2026-12-21T17:40:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-21T17:40:00Z"
   },
   {
    "id": "2026-12-21-sas-network-scheduler",
@@ -943,11 +956,16 @@
    "salaryBasis": "Estimate from Glassdoor/Levels-type ranges for airline network/schedule planners in Stockholm; not stated. Low confidence.",
    "sector": "Aviation",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Design and optimise SAS flight schedules (balancing commercial opportunity, aircraft utilisation, operational constraints), adapt the traffic programme to capacity changes and manage airport slots.",
    "title": "Network Scheduler",
    "url": "https://www.linkedin.com/jobs/view/4504579557",
-   "why": "Closest match of the day: this is network scheduling, what he did at Flix for buses: building timetables, balancing capacity against demand, business cases for lines. SAS says it is open to junior through senior and will adapt the scope; Nordics are a priority region."
+   "why": "Closest match of the day: this is network scheduling, what he did at Flix for buses: building timetables, balancing capacity against demand, business cases for lines. SAS says it is open to junior through senior and will adapt the scope; Nordics are a priority region.",
+   "statusAt": "2026-12-21T17:40:00Z",
+   "at_applied": "2026-12-21T17:40:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-21T17:40:00Z",
+   "deadline": "2027-01-10"
   }
  ],
  "companies": [
@@ -1097,6 +1115,46 @@
    "title": "Operations Manager – First & Middle Mile",
    "url": "https://www.linkedin.com/jobs/view/4502972479",
    "via": "public"
+  },
+  {
+   "id": "2026-12-21-sas-network-scheduler",
+   "jobId": "2026-12-21-sas-network-scheduler",
+   "title": "Network Scheduler",
+   "company": "SAS – Scandinavian Airlines",
+   "url": "https://www.linkedin.com/jobs/view/4504579557",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~65 → 75/100); gaps: airline systems, IATA slots."
+  },
+  {
+   "id": "2026-12-21-distribusion-expansion-airport-transfers",
+   "jobId": "2026-12-21-distribusion-expansion-airport-transfers",
+   "title": "Expansion Manager, Airport Transfers",
+   "company": "Distribusion Technologies",
+   "url": "https://www.linkedin.com/jobs/view/4504806706",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~55 → 68/100); gap: no sales/BD quota."
+  },
+  {
+   "id": "2026-12-21-medlog-truck-fleet-supervisor",
+   "jobId": "2026-12-21-medlog-truck-fleet-supervisor",
+   "title": "Truck Fleet Supervisor (global trucking strategy)",
+   "company": "MEDLOG (MSC Group)",
+   "url": "https://www.linkedin.com/jobs/view/4502895859",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~35 → 45/100); gaps: 10 yrs trucking leadership, TMS, French."
+  },
+  {
+   "id": "2026-12-21-drc-supply-chain-localisation-advisor",
+   "jobId": "2026-12-21-drc-supply-chain-localisation-advisor",
+   "title": "Global Supply Chain Localisation Advisor",
+   "company": "Danish Refugee Council (DRC)",
+   "url": "https://www.impactpool.org/jobs/1254652",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~25 → 35/100); gap: no humanitarian supply chain. Upload degree certificate; closes 7 Jan."
   }
  ]
 }
