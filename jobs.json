@@ -592,7 +592,7 @@
    "id": "2026-12-20-freenow-senior-program-partnerships-av",
    "appeal": 8,
    "applicants": "200+",
-   "careersUrl": "https://job-boards.greenhouse.io/freenow/jobs/8382343",
+   "careersUrl": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002",
    "company": "FREENOW by Lyft",
    "date": "2026-12-20",
    "entry": "",
@@ -607,11 +607,16 @@
    "salaryBasis": "Glassdoor, Senior Partnerships Manager in Berlin (generic, 5 salaries): median €54k, upper quartile €70k; FREENOW Senior Product Manager €85–94k. Low confidence.",
    "sector": "Mobility startup",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Runs the launch and ongoing operations of Lyft's robotaxi partnerships in Europe: launch plans, partner contact, programme health and joint roadmaps.",
    "title": "Senior Program & Partnerships Manager – Autonomous Vehicle",
    "url": "https://www.linkedin.com/jobs/view/4489220041",
-   "why": "Launching new markets with external operators, aligning many internal teams and running partner relationships — like the Brazil launch and the Catedral partnership. Berlin, mobility."
+   "why": "Launching new markets with external operators, aligning many internal teams and running partner relationships — like the Brazil launch and the Catedral partnership. Berlin, mobility.",
+   "statusAt": "2026-12-22T18:14:24Z",
+   "at_applied": "2026-12-22T18:14:24Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-22T18:14:24Z",
+   "tailor": true
   },
   {
    "id": "2026-12-20-gomore-portugal-market-launch",
@@ -1016,11 +1021,16 @@
    "salaryBasis": "Payscale, Amazon Luxembourg Logistics Program Manager (base €70–98k, median €82k). Related title, medium confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Own delivery-promise accuracy for an EU region or country: strategy, root-cause analysis, and trade-offs between speed, cost and capacity, working with tech and country teams.",
    "title": "Transportation Manager, Delivery Estimate Accuracy (STEP – Speed and Service Programs)",
    "url": "https://www.linkedin.com/jobs/view/4505184762",
-   "why": "Performance dashboards, cross-country coordination, planning–IT integration and balancing cost against capacity come straight from his Flix work. Basic requirements are modest (MS Office and/or SQL, degree, fluent English)."
+   "why": "Performance dashboards, cross-country coordination, planning–IT integration and balancing cost against capacity come straight from his Flix work. Basic requirements are modest (MS Office and/or SQL, degree, fluent English).",
+   "statusAt": "2026-12-22T18:14:24Z",
+   "at_applied": "2026-12-22T18:14:24Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-22T18:14:24Z",
+   "tailor": true
   },
   {
    "id": "2026-12-22-arla-logistics-network-strategy",
@@ -1234,11 +1244,17 @@
    "salaryBasis": "Denmark: Payscale planner average DKK 510k to supply chain manager average DKK 632k, low confidence. Vilnius: band stated in the posting (€3,922–5,883/month).",
    "sector": "Other",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Balance demand and supply across the Nordic and Baltic markets: allocations, terminal flows, forecasts, dashboards and business development projects.",
    "title": "Planning & Optimization Manager, Nordics & Baltics",
    "url": "https://www.linkedin.com/jobs/view/4504478219",
-   "why": "Allocating capacity across markets, forecasting demand and seasonality, Power BI dashboards and aligning several country teams are what he did in network planning."
+   "why": "Allocating capacity across markets, forecasting demand and seasonality, Power BI dashboards and aligning several country teams are what he did in network planning.",
+   "statusAt": "2026-12-22T18:14:24Z",
+   "at_applied": "2026-12-22T18:14:24Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-22T18:14:24Z",
+   "tailor": true,
+   "contacts": "HR contact: Helen Coxon (named in the posting)"
   }
  ],
  "companies": [
@@ -1487,6 +1503,36 @@
    "status": "ready",
    "via": "public",
    "result": "CV + cover letter sent to Renato (match ~43 → 55/100); gaps: SAP/ERP, warehousing, manufacturing."
+  },
+  {
+   "id": "2026-12-20-freenow-senior-program-partnerships-av",
+   "jobId": "2026-12-20-freenow-senior-program-partnerships-av",
+   "title": "Senior Program & Partnerships Manager – Autonomous Vehicle",
+   "company": "FREENOW by Lyft",
+   "url": "https://app.careerpuck.com/job-board/lyft/job/8995335002?gh_jid=8995335002",
+   "status": "ready",
+   "via": "chat",
+   "result": "CV + cover letter sent to Renato (match ~58 → 70/100); gaps: autonomous vehicles, joint roadmaps. Apply on the Lyft careers page."
+  },
+  {
+   "id": "2026-12-22-amazon-transportation-manager-dea",
+   "jobId": "2026-12-22-amazon-transportation-manager-dea",
+   "title": "Transportation Manager, Delivery Estimate Accuracy (STEP – Speed and Service Programs)",
+   "company": "Amazon",
+   "url": "https://www.linkedin.com/jobs/view/4505184762",
+   "status": "ready",
+   "via": "chat",
+   "result": "CV + cover letter sent to Renato (match ~57 → 68/100); gaps: parcel delivery, SQL. Tell the Carrier Mix recruiter."
+  },
+  {
+   "id": "2026-12-22-yara-planning-optimization-manager",
+   "jobId": "2026-12-22-yara-planning-optimization-manager",
+   "title": "Planning & Optimization Manager, Nordics & Baltics",
+   "company": "Yara International",
+   "url": "https://www.linkedin.com/jobs/view/4504478219",
+   "status": "ready",
+   "via": "chat",
+   "result": "CV + cover letter sent to Renato (match ~50 → 62/100); gaps: SAP/ERP, physical products. Deadline 10 January."
   }
  ]
 }
