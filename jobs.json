@@ -1117,11 +1117,17 @@
    "salaryBasis": "Estimate from Payscale Denmark, Supply Chain Manager (average DKK 632k, 90th percentile DKK 795k). No DSV-specific figure found. Low confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Small strategy team in the Road CEO Office: business cases, strategic initiatives with country teams, KPI follow-up and decision papers for executive management.",
    "title": "Strategy Manager, DSV Road",
    "url": "https://www.linkedin.com/jobs/view/4504040732",
-   "why": "Joint business cases for new lines, network budget allocation, launch approvals across countries and Power BI/KPI work at Flix match the core tasks. Road transport and Denmark are both priorities."
+   "why": "Joint business cases for new lines, network budget allocation, launch approvals across countries and Power BI/KPI work at Flix match the core tasks. Road transport and Denmark are both priorities.",
+   "statusAt": "2026-12-22T18:06:31Z",
+   "at_applied": "2026-12-22T18:06:31Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-22T18:06:31Z",
+   "tailor": true,
+   "contacts": "Hiring manager: Julie Vennestrøm Nielsen (named in the posting)"
   },
   {
    "id": "2026-12-22-hongqi-logistics-lead",
@@ -1142,11 +1148,16 @@
    "salaryBasis": "Stated in the posting. High confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Set up and scale the European logistics network for a Chinese premium EV brand: port-to-dealer flows, 3PL partners, capacity planning, budget and KPIs. Benelux first, then more markets.",
    "title": "Logistics Lead (build the European vehicle-logistics network)",
    "url": "https://www.linkedin.com/jobs/view/4504446059",
-   "why": "Building a network with external partners, planning capacity ahead of demand, negotiating terms and owning budget is close to what he did launching Brazil with partner operators at Flix."
+   "why": "Building a network with external partners, planning capacity ahead of demand, negotiating terms and owning budget is close to what he did launching Brazil with partner operators at Flix.",
+   "statusAt": "2026-12-22T18:06:31Z",
+   "at_applied": "2026-12-22T18:06:31Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-22T18:06:31Z",
+   "tailor": true
   },
   {
    "id": "2026-12-22-oi-logistics-transformation-lead",
@@ -1167,11 +1178,16 @@
    "salaryBasis": "Payscale Switzerland, Logistics Manager (average CHF 98k, 90th percentile CHF 133k). Low to medium confidence.",
    "sector": "Logistics",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Lead logistics transformation projects across Europe from business case to rollout, with plants, regional logistics teams and finance.",
    "title": "EU Logistics Transformation Project Lead (12–18 month assignment)",
    "url": "https://www.linkedin.com/jobs/view/4505172879",
-   "why": "Multi-country launches, business cases and moving projects from plan to operation match his Flix record. Italian B1 is a small plus here."
+   "why": "Multi-country launches, business cases and moving projects from plan to operation match his Flix record. Italian B1 is a small plus here.",
+   "statusAt": "2026-12-22T18:06:31Z",
+   "at_applied": "2026-12-22T18:06:31Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-22T18:06:31Z",
+   "tailor": true
   },
   {
    "id": "2026-12-22-tui-scheduling-slot-manager",
@@ -1441,6 +1457,36 @@
    "title": "Network Scheduler",
    "url": "https://www.linkedin.com/jobs/view/4504579557",
    "via": "public"
+  },
+  {
+   "id": "2026-12-22-dsv-road-strategy-manager",
+   "jobId": "2026-12-22-dsv-road-strategy-manager",
+   "title": "Strategy Manager, DSV Road",
+   "company": "DSV",
+   "url": "https://www.linkedin.com/jobs/view/4504040732",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~55 → 68/100); gaps: consulting/strategy background, AI tools."
+  },
+  {
+   "id": "2026-12-22-hongqi-logistics-lead",
+   "jobId": "2026-12-22-hongqi-logistics-lead",
+   "title": "Logistics Lead (build the European vehicle-logistics network)",
+   "company": "HONGQI Europe (FAW Group)",
+   "url": "https://www.linkedin.com/jobs/view/4504446059",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~45 → 57/100); gaps: vehicle logistics, ports, customs, 3PL tenders. Must live near Amsterdam."
+  },
+  {
+   "id": "2026-12-22-oi-logistics-transformation-lead",
+   "jobId": "2026-12-22-oi-logistics-transformation-lead",
+   "title": "EU Logistics Transformation Project Lead (12–18 month assignment)",
+   "company": "O-I (glass packaging)",
+   "url": "https://www.linkedin.com/jobs/view/4505172879",
+   "status": "ready",
+   "via": "public",
+   "result": "CV + cover letter sent to Renato (match ~43 → 55/100); gaps: SAP/ERP, warehousing, manufacturing."
   }
  ]
 }
