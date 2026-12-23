@@ -1426,11 +1426,17 @@
    "salaryBasis": "Levels.fyi, Uber Business Operations Manager in the Netherlands (L3 €66.6k to L4 €95.7k total pay, median €89k). Related title, medium confidence.",
    "sector": "Mobility",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Own the EMEA strategy for Uber's women-driver product: choose and launch new countries, build driver supply, support local teams and track results. A 2027 expansion into major markets is planned.",
    "title": "Regional Operations Manager, EMEA Central Operations (Women Drivers)",
    "url": "https://www.linkedin.com/jobs/view/4098519280",
-   "why": "Launching the Brazil network, choosing where capacity goes, joint business cases and working with teams in several countries match the market-launch part of this role."
+   "why": "Launching the Brazil network, choosing where capacity goes, joint business cases and working with teams in several countries match the market-launch part of this role.",
+   "statusAt": "2026-12-23T18:08:00Z",
+   "at_applied": "2026-12-23T18:08:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-23T18:08:00Z",
+   "tailor": true,
+   "contacts": "Raquel, Head of Rider MEA (named in the posting)"
   },
   {
    "id": "2026-12-23-wayandsat-head-revenue-route-planning",
@@ -1450,11 +1456,17 @@
    "salaryBasis": "Own estimate for a head-of-function role in Madrid; no matching published figure found. Low confidence, ask early.",
    "sector": "Mobility",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "A multinational in the mobility sector wants someone to lead route and demand planning, pricing, capacity and distribution, including agreements with operators and partners.",
    "title": "Head of Revenue Management, Distribution & Route Planning",
    "url": "https://www.linkedin.com/jobs/view/4505935100",
-   "why": "Route planning, capacity management, demand forecasting and agreements with partner operators are the core of his Flix work, and passenger-transport or travel experience is a must here."
+   "why": "Route planning, capacity management, demand forecasting and agreements with partner operators are the core of his Flix work, and passenger-transport or travel experience is a must here.",
+   "statusAt": "2026-12-23T18:08:00Z",
+   "at_applied": "2026-12-23T18:08:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-23T18:08:00Z",
+   "tailor": true,
+   "contacts": "Diana Soto Santamaría, Way&Sat Executive Search (posted the job)"
   },
   {
    "id": "2026-12-23-teamblue-strategic-commercial-projects",
@@ -1793,6 +1805,30 @@
    "title": "Planning & Optimization Manager, Nordics & Baltics",
    "url": "https://www.linkedin.com/jobs/view/4504478219",
    "via": "chat"
+  },
+  {
+   "jobId": "2026-12-23-wayandsat-head-revenue-route-planning",
+   "title": "Head of Revenue Management, Distribution & Route Planning",
+   "company": "Way&Sat Executive Search (client not named)",
+   "url": "https://www.linkedin.com/jobs/view/4505935100",
+   "status": "ready",
+   "via": "public",
+   "requestedAt": "2026-12-23T17:57:56Z",
+   "finishedAt": "2026-12-23T18:08:00Z",
+   "result": "CV + cover letter sent to Renato (match ~56 → 68/100); gaps: pricing and revenue management, indirect sales channels. Interviews likely in Spanish.",
+   "id": "2026-12-23-wayandsat-head-revenue-route-planning"
+  },
+  {
+   "jobId": "2026-12-23-uber-regional-ops-women-drivers",
+   "title": "Regional Operations Manager, EMEA Central Operations (Women Drivers)",
+   "company": "Uber",
+   "url": "https://jobs.uber.com/en/jobs/306200/",
+   "status": "ready",
+   "via": "public",
+   "requestedAt": "2026-12-23T17:58:38Z",
+   "finishedAt": "2026-12-23T18:08:00Z",
+   "result": "CV + cover letter sent to Renato (match ~52 → 64/100); gaps: SQL (basic requirement), driver incentives, product teams.",
+   "id": "2026-12-23-uber-regional-ops-women-drivers"
   }
  ]
 }
