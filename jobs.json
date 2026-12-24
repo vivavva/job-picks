@@ -1645,11 +1645,18 @@
    "salaryBasis": "Stated in the posting (base salary); the Amsterdam ad on LinkedIn also mentions variable pay",
    "sector": "Mobility",
    "source": "LinkedIn",
-   "status": "new",
+   "status": "applied",
    "summary": "Help cities, transit authorities and operators across Europe use Remix, Via's transport planning and scheduling platform: demos, training, workflow advice, product feedback. Up to 30% travel in Europe.",
    "title": "Partner Enablement Manager, Remix (public transport planning software)",
    "url": "https://www.linkedin.com/jobs/view/4504981801",
-   "why": "He has spent years doing what Remix users do: designing lines, schedules and capacity at FlixBus, working with partner operators, and linking planning with IT and ticketing. The posting asks for 5+ years in transportation planning or similar."
+   "why": "He has spent years doing what Remix users do: designing lines, schedules and capacity at FlixBus, working with partner operators, and linking planning with IT and ticketing. The posting asks for 5+ years in transportation planning or similar.",
+   "statusAt": "2026-12-24T20:22:00Z",
+   "at_apply": "2026-12-24T19:30:10.103Z",
+   "at_applied": "2026-12-24T20:22:00Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-24T20:22:00Z",
+   "tailor": true,
+   "contacts": "No public contacts found"
   }
  ],
  "companies": [
@@ -1992,6 +1999,19 @@
    "title": "Head of Revenue Management, Distribution & Route Planning",
    "url": "https://www.linkedin.com/jobs/view/4505935100",
    "via": "public"
+  },
+  {
+   "id": "2026-12-24-via-remix-partner-enablement",
+   "jobId": "2026-12-24-via-remix-partner-enablement",
+   "title": "Partner Enablement Manager, Remix (public transport planning software)",
+   "company": "Via",
+   "url": "https://www.linkedin.com/jobs/view/4504981801",
+   "careersUrl": "https://job-boards.greenhouse.io/via/jobs/8999397002",
+   "status": "ready",
+   "via": "public",
+   "requestedAt": "2026-12-24T19:30:10.118Z",
+   "finishedAt": "2026-12-24T20:22:00Z",
+   "result": "CV + cover letter sent to Renato (match ~62 → 74/100); gaps: Remix, software training. Apply to the Berlin ad only; the form asks why Via."
   }
  ]
 }
