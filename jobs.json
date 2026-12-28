@@ -1704,15 +1704,18 @@
    "salaryBasis": "Estimate: Levels.fyi, Amazon Programme Manager in Luxembourg, average total pay L4 ≈ €61k and L5 ≈ €87k (May 2026). The posting does not state the level. Medium to low confidence.",
    "sector": "Mobility",
    "source": "Amazon careers (weekly sweep)",
-   "status": "apply",
+   "status": "applied",
    "summary": "Launch and scale Amazon's e-cargo bike, electric moped and walker delivery sites across European cities: readiness, go-live, performance after launch and the launch playbook. About 20% travel.",
    "title": "ACES Manager Micromobility (EU launch of e-cargo bike, moped and walker delivery)",
    "url": "https://atoz.amazon/en-us/jobs/job/10608164",
    "why": "At Flix he launched new networks and lines in several countries with partner operators and tracked their performance. This is the same launch work on a city delivery network.",
    "contacts": "No public contacts found",
-   "statusAt": "2026-12-28T15:42:15.708Z",
+   "statusAt": "2026-12-28T15:58:28Z",
    "at_apply": "2026-12-28T15:42:15.708Z",
-   "tailor": true
+   "tailor": true,
+   "at_applied": "2026-12-28T15:58:28Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-28T15:58:28Z"
   },
   {
    "id": "2026-12-28-amazon-middle-mile-planning-analyst",
@@ -1885,12 +1888,17 @@
    "salaryBasis": "Estimate by the job board frontaliereticino.ch for other MSC manager roles in Geneva, not for this one. Low confidence.",
    "sector": "Cruise",
    "source": "LinkedIn (weekly sweep)",
-   "status": "new",
+   "status": "applied",
    "summary": "Help decide where each ship sails and in which season: compare itineraries and fleet allocation using demand, price, capacity, fuel and port costs, and recommend changes.",
    "title": "Commercial Performance and Optimisation Manager (Fleet Deployment & Cruise Planning)",
    "url": "https://www.linkedin.com/jobs/view/4491713059",
    "why": "Deciding where capacity goes, by route and season, was the core of his network planning at Flix, together with business cases and KPI dashboards (Power BI).",
-   "contacts": "No public contacts found"
+   "contacts": "No public contacts found",
+   "statusAt": "2026-12-28T15:59:10Z",
+   "at_applied": "2026-12-28T15:59:10Z",
+   "autoApplied": true,
+   "sentAt": "2026-12-28T15:59:10Z",
+   "tailor": true
   },
   {
    "id": "2026-12-28-qogita-logistics-lead",
@@ -2315,7 +2323,7 @@
    "requestedAt": "2026-12-28T15:42:15.721Z",
    "finishedAt": "2026-12-28T16:00:00Z",
    "status": "ready",
-   "result": "CV + cover letter ready (match ~60 → 72/100); gaps: last-mile delivery, SQL. Not emailed yet: Vika will send the files.",
+   "result": "CV + cover letter sent to Renato (match ~60 → 72/100); gaps: last-mile delivery, SQL. Tell the Carrier Mix recruiter.",
    "via": "public"
   },
   {
@@ -2328,7 +2336,7 @@
    "requestedAt": "2026-12-28T15:42:28.022Z",
    "finishedAt": "2026-12-28T16:00:00Z",
    "status": "ready",
-   "result": "CV + cover letter ready (match ~42 → 54/100); gap: consulting experience is required and he has none. Not emailed yet: Vika will send the files.",
+   "result": "CV + cover letter sent to Renato (match ~42 → 54/100); gap: consulting experience is required and he has none.",
    "via": "public"
   }
  ]
