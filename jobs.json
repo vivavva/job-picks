@@ -1704,11 +1704,15 @@
    "salaryBasis": "Estimate: Levels.fyi, Amazon Programme Manager in Luxembourg, average total pay L4 ≈ €61k and L5 ≈ €87k (May 2026). The posting does not state the level. Medium to low confidence.",
    "sector": "Mobility",
    "source": "Amazon careers (weekly sweep)",
-   "status": "new",
+   "status": "apply",
    "summary": "Launch and scale Amazon's e-cargo bike, electric moped and walker delivery sites across European cities: readiness, go-live, performance after launch and the launch playbook. About 20% travel.",
    "title": "ACES Manager Micromobility (EU launch of e-cargo bike, moped and walker delivery)",
    "url": "https://atoz.amazon/en-us/jobs/job/10608164",
-   "why": "At Flix he launched new networks and lines in several countries with partner operators and tracked their performance. This is the same launch work on a city delivery network."
+   "why": "At Flix he launched new networks and lines in several countries with partner operators and tracked their performance. This is the same launch work on a city delivery network.",
+   "contacts": "No public contacts found",
+   "statusAt": "2026-12-28T15:42:15.708Z",
+   "at_apply": "2026-12-28T15:42:15.708Z",
+   "tailor": true
   },
   {
    "id": "2026-12-28-amazon-middle-mile-planning-analyst",
@@ -1885,7 +1889,8 @@
    "summary": "Help decide where each ship sails and in which season: compare itineraries and fleet allocation using demand, price, capacity, fuel and port costs, and recommend changes.",
    "title": "Commercial Performance and Optimisation Manager (Fleet Deployment & Cruise Planning)",
    "url": "https://www.linkedin.com/jobs/view/4491713059",
-   "why": "Deciding where capacity goes, by route and season, was the core of his network planning at Flix, together with business cases and KPI dashboards (Power BI)."
+   "why": "Deciding where capacity goes, by route and season, was the core of his network planning at Flix, together with business cases and KPI dashboards (Power BI).",
+   "contacts": "No public contacts found"
   },
   {
    "id": "2026-12-28-qogita-logistics-lead",
@@ -2298,6 +2303,32 @@
    "status": "ready",
    "title": "Partner Enablement Manager, Remix (public transport planning software)",
    "url": "https://www.linkedin.com/jobs/view/4504981801",
+   "via": "public"
+  },
+  {
+   "id": "2026-12-28-amazon-micromobility-manager",
+   "jobId": "2026-12-28-amazon-micromobility-manager",
+   "company": "Amazon",
+   "title": "ACES Manager Micromobility (EU launch of e-cargo bike, moped and walker delivery)",
+   "url": "https://atoz.amazon/en-us/jobs/job/10608164",
+   "careersUrl": "https://atoz.amazon/en-us/jobs/job/10608164",
+   "requestedAt": "2026-12-28T15:42:15.721Z",
+   "finishedAt": "2026-12-28T16:00:00Z",
+   "status": "ready",
+   "result": "CV + cover letter ready (match ~60 → 72/100); gaps: last-mile delivery, SQL. Not emailed yet: Vika will send the files.",
+   "via": "public"
+  },
+  {
+   "id": "2026-12-28-msc-cruises-deployment-optimisation",
+   "jobId": "2026-12-28-msc-cruises-deployment-optimisation",
+   "company": "MSC Cruises",
+   "title": "Commercial Performance and Optimisation Manager (Fleet Deployment & Cruise Planning)",
+   "url": "https://www.linkedin.com/jobs/view/4491713059",
+   "careersUrl": "https://careers.msccruises.com/gb/en",
+   "requestedAt": "2026-12-28T15:42:28.022Z",
+   "finishedAt": "2026-12-28T16:00:00Z",
+   "status": "ready",
+   "result": "CV + cover letter ready (match ~42 → 54/100); gap: consulting experience is required and he has none. Not emailed yet: Vika will send the files.",
    "via": "public"
   }
  ]
