@@ -1736,11 +1736,17 @@
    "salaryBasis": "Estimate: Levels.fyi, Amazon Luxembourg analyst total compensation, L4 ≈ €57k and L5 ≈ €86k (figures collected for the Carrier Mix card on 17 Dec). The posting does not state the level. Medium to low confidence.",
    "sector": "Logistics",
    "source": "Amazon careers",
-   "status": "new",
+   "status": "applied",
    "summary": "Build 1–3+ year plans for Amazon's European middle mile network: flows between sites, network connectivity, sort centre locations and savings. About 70% analysis and 30% stakeholder and project work.",
    "title": "Analyst, Middle Mile Planning (Long-Term Planning)",
    "url": "https://atoz.amazon/en-us/jobs/job/10636469",
-   "why": "This is long-term network planning. At Flix he planned a large transport network, allocated its budget and built business cases with Operations, and he works with KPI dashboards (Power BI) and Excel."
+   "why": "This is long-term network planning. At Flix he planned a large transport network, allocated its budget and built business cases with Operations, and he works with KPI dashboards (Power BI) and Excel.",
+   "statusAt": "2026-12-30T10:22:11Z",
+   "at_apply": "2026-12-29T19:17:01.385Z",
+   "at_applied": "2026-12-30T10:22:11Z",
+   "sentAt": "2026-12-30T10:22:11Z",
+   "autoApplied": true,
+   "tailor": true
   },
   {
    "id": "2026-12-28-dsv-contract-logistics-strategy",
@@ -2365,6 +2371,19 @@
    "title": "Commercial Performance and Optimisation Manager (Fleet Deployment & Cruise Planning)",
    "url": "https://www.linkedin.com/jobs/view/4491713059",
    "via": "public"
+  },
+  {
+   "id": "2026-12-28-amazon-middle-mile-planning-analyst",
+   "jobId": "2026-12-28-amazon-middle-mile-planning-analyst",
+   "title": "Analyst, Middle Mile Planning (Long-Term Planning)",
+   "company": "Amazon",
+   "url": "https://atoz.amazon/en-us/jobs/job/10636469",
+   "careersUrl": "https://atoz.amazon/en-us/jobs/job/10636469",
+   "status": "ready",
+   "via": "public",
+   "requestedAt": "2026-12-29T19:17:01.398Z",
+   "finishedAt": "2026-12-30T10:22:11Z",
+   "result": "CV + cover letter sent to Renato (match ~63 → 75/100); gaps: parcel flows, planning models, SQL. Tell the Carrier Mix recruiter."
   }
  ]
 }
